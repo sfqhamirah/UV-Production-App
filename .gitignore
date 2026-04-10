@@ -8,3 +8,18 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment variables - NEVER commit this!
+.env
+
+# Qdrant local storage
+qdrant_storage/
+
+# Uploaded PDFs
+uploads/
+
+# IDE
+.idea/
+
+# Python version pin
+.python-version
