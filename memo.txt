@@ -1,0 +1,9 @@
+terminal 1 - uvicorn main:app --reload
+
+terminal 2 - npx inngest-cli dev -u http://127.0.0.1:8000/api/inngest
+
+terminal 3 - docker run -d --name qdrant-db -p 6333:6333 -v ${PWD}/qdrant_storage:/qdrant/storage qdrant/qdrant
+
+uv run streamlit run .\streamlit_app.py
+
+docker start qdrant-db
